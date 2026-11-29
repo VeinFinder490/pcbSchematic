@@ -5448,172 +5448,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Zener"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Fuse"
 			(pin_numbers
 				(hide yes)
@@ -8774,7 +8608,7 @@
 		)
 		(uuid "3cb257d6-c190-4da5-98f6-6a8bcc53c94e")
 	)
-	(text_box "LT3652HV buck charger, 20 V in → 3S Li-ion.\nFloat 12.55 V (R19 953k / R20 340k).\nCharge current 1 A (R13 0.1 Ω). Timer 3 h (C12 0.68 µF).\nNTC on J8: Eaton NRSE104F3380B1F (10k, B3380) pauses charging if the pack is too hot or cold."
+	(text_box "LT3652HV buck charger, 20 V in → 3S Li-ion.\nFloat 12.55 V (R10 953k / R11 340k).\nCharge current 1 A (R9 0.1 Ω). Timer 3 h (C8 0.68 µF).\nNTC on J3: Eaton NRSE104F3380B1F (10k, B3380) pauses charging if the pack is too hot or cold."
 		(exclude_from_sim no)
 		(at 320.04 78.74 0)
 		(size 71.12 11.43)
@@ -8795,10 +8629,10 @@
 		)
 		(uuid "47786261-e9d3-4e60-b8f4-c7c285601d7c")
 	)
-	(text_box "TPS56637: VSYS (9-12.6 V) → 5.0 V, 6 A max (R1 73.2k / R2 10k).\nPowers the Pi (J1), projector (J10), fan (J9) and ultrasonic (J11).\nJ4 switch: closed = OFF (pulls EN low)."
+	(text_box "TPS56637: VSYS (8.25-12.6 V) → 5.0 V, 6 A max (R12 73.2k / R13 10k).\nPowers the Pi (J6), projector (J10), fan (J9) and ultrasonic (J4).\nJ5 switch: closed = OFF (pulls EN low)."
 		(exclude_from_sim no)
 		(at 41.91 165.1 0)
-		(size 66.04 7.62)
+		(size 68.58 7.6199)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -8816,7 +8650,7 @@
 		)
 		(uuid "b8d06d57-83b8-419b-a827-63371db8e539")
 	)
-	(text_box "DLP2000 EVM plugs in here. Pi drives RGB565 over DPI.\nUnused data bits pulled down with 10k (R3-R10).\nPi writes DLPC2607 reg 0x0D over I2C at boot."
+	(text_box "DLP2000 EVM plugs in here. Pi drives RGB565 over DPI.\nUnused data bits pulled down with 10k (R16-R23).\nPi writes DLPC2607 reg 0x0D over I2C at boot."
 		(exclude_from_sim no)
 		(at 212.09 215.9 0)
 		(size 52.07 7.62)
@@ -8858,7 +8692,7 @@
 		)
 		(uuid "cb5e3f65-2d86-43e8-b68f-d2fd732f1c7f")
 	)
-	(text_box "NIR LED driver (off-board LEDs)\nJ6 → LED ring board around the camera lens:\n6x OSRAM SFH 4554, 850 nm IR, 2 strings of 3\nString 1: J6.1 VSYS → 3 LEDs → J6.2 → U5\nString 2: J6.1 VSYS → 3 LEDs → J6.3 → U6\nU5, U6: NSI45090JDT4G, fixed 90 mA each\nQ2 AO3400A switches both strings on/off from GPIO27"
+	(text_box "NIR LED driver (off-board LEDs)\nJ11 → LED ring board around the camera lens:\n6x OSRAM SFH 4554, 850 nm IR, 2 strings of 3\nString 1: J11.1 VSYS → 3 LEDs → J11.2 → U6\nString 2: J11.1 VSYS → 3 LEDs → J11.3 → U5\nU5, U6: NSI45090JDT4G, fixed 90 mA each\nQ3 AO3400A switches both strings on/off from GPIO27"
 		(exclude_from_sim no)
 		(at 110.49 261.5048 0)
 		(size 46.99 16.6252)
@@ -8879,7 +8713,7 @@
 		)
 		(uuid "d280c552-7835-458e-8d98-2edf38fd22ce")
 	)
-	(text_box "Tenergy 31012 3S 2200 mAh pack (built-in protection board).\nQ3 P-FET blocks a reversed battery. D6 15 V zener protects the gate.\nSW2 Cantherm CS705025Y, 50 °C thermostat in the pack's + lead (off-board)"
+	(text_box "Tenergy 31012 3S 2200 mAh pack (built-in protection board).\nQ1 P-FET blocks a reversed battery. D6 15 V zener protects the gate.\nSW2 Cantherm CS705025Y, 50 °C thermostat in the pack's + lead (off-board)"
 		(exclude_from_sim no)
 		(at 363.22 16.51 0)
 		(size 43.18 13.97)
@@ -8900,7 +8734,7 @@
 		)
 		(uuid "d5b164f1-812e-4a19-ac10-126ade7633e7")
 	)
-	(text_box "HC-SR04 at 5 V. R25/R26 divide ECHO from 5 V to 3.3 V for the Pi."
+	(text_box "HC-SR04 at 5 V. R14/R15 divide ECHO from 5 V to 3.3 V for the Pi."
 		(exclude_from_sim no)
 		(at 372.11 193.04 0)
 		(size 17.78 10.094)
@@ -8921,10 +8755,10 @@
 		)
 		(uuid "e7cd16ab-5e13-4f2d-94db-0ff4244db86d")
 	)
-	(text_box "AP33771C requests 20 V / 2 A from the charger over CC.\nVSEL R17 39k = 20 V, ISEL R18 52.3k = 2 A.\nQ1 turns CHG_IN on only after the 20 V contract.\nR15 5 mΩ senses input current."
+	(text_box "AP33771C requests 20 V / 2 A from the charger over CC.\nVSEL R6 39k = 20 V, ISEL R7 52.3k = 2 A.\nQ2 turns CHG_IN on only after the 20 V contract.\nR4 5 mΩ senses input current."
 		(exclude_from_sim no)
 		(at 153.67 76.2 0)
-		(size 54.61 11.43)
+		(size 54.61 9.2645)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -8941,12 +8775,6 @@
 			(justify left top)
 		)
 		(uuid "faa534b3-1b2b-41a6-b595-f7e5cd0a6a3c")
-	)
-	(junction
-		(at 360.68 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "017ab5dc-2370-4f68-a696-f3fe8ce58d70")
 	)
 	(junction
 		(at 187.96 64.77)
@@ -14846,8 +14674,8 @@
 				)
 			)
 		)
-		(property "Value" "BZX84C6V2"
-			(at 306.324 51.308 90)
+		(property "Value" "BZT52C6V2-7-F"
+			(at 309.88 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14856,7 +14684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 299.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -16795,7 +16623,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Zener")
+		(lib_id "Transistor_FET:CSD17577Q3A")
 		(at 360.68 50.8 90)
 		(unit 1)
 		(body_style 1)
@@ -16807,50 +16635,51 @@
 		(fields_autoplaced yes)
 		(uuid "33971a51-8930-44cf-819b-91df752d8c25")
 		(property "Reference" "D6"
-			(at 363.22 49.5299 90)
+			(at 360.68 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "BZT52C15-7-F"
-			(at 363.22 52.0699 90)
+		(property "Value" "CSD17577Q3A"
+			(at 360.68 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 360.68 50.8 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 50.8 0)
+		(property "Footprint" "Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET"
+			(at 362.585 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
+				(justify left)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd17577q3a.pdf"
+			(at 364.49 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "35A Id, 30V Vds, NexFET N-Channel Power MOSFET, 4.0mOhm Ron, Qg Typ 12nC, VSON-8 3.3x3.3mm"
 			(at 360.68 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -16866,6 +16695,15 @@
 		)
 		(pin "2"
 			(uuid "56912fd1-d7c9-42b7-b0d3-348eb416a3da")
+		)
+		(pin "3"
+			(uuid "8b8a8967-6c1e-4cf7-8120-15a05e9cdcc1")
+		)
+		(pin "5"
+			(uuid "3e39d181-09b9-4841-9387-bb4bd7e03ab4")
+		)
+		(pin "4"
+			(uuid "9ba1a087-61a1-4c61-9b31-ad77ca67adf1")
 		)
 		(instances
 			(project "capstone"
