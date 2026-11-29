@@ -5,8 +5,8 @@
 	(uuid "d2759fa5-c718-4701-a0bb-3a0cc81e36b7")
 	(paper "A4")
 	(title_block
-		(title "NIR LED Board")
-		(date "2026-11-24")
+		(title "PCB-2 NIR LED Board")
+		(date "2026-11-27")
 		(rev "1")
 		(company "Team 32")
 	)

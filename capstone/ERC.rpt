@@ -1,29 +1,29 @@
-ERC report (2026-11-27T21:48:06, Encoding UTF8)
+ERC report (2026-11-29T17:37:58, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2350 mils, 5000 mils): Symbol U1 Pin 1 [EN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3750 mils, 4800 mils): Symbol U1 Pin 7 [BOOT, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3750 mils, 5100 mils): Symbol U1 Pin 6 [SW, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(3750 mils, 5500 mils): Symbol U1 Pin 2 [FB, Power input, Line]
 [pin_to_pin]: Pins of type Output and Power output are connected
     ; error
-    @(2450 mils, 6800 mils): Symbol U2 Pin 9 [BAT, Output, Line]
-    @(5300 mils, 6800 mils): Symbol #FLG04 Pin 1 [Power output, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(12400 mils, 2750 mils): Symbol U1 Pin 1 [EN, Power input, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(13800 mils, 2550 mils): Symbol U1 Pin 7 [BOOT, Power input, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(13800 mils, 2850 mils): Symbol U1 Pin 6 [SW, Power input, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(13800 mils, 3250 mils): Symbol U1 Pin 2 [FB, Power input, Line]
+    @(11250 mils, 1750 mils): Symbol U2 Pin 9 [BAT, Output, Line]
+    @(14900 mils, 1750 mils): Symbol #FLG04 Pin 1 [Power output, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(3850 mils, 2300 mils): Label 'GPIO25'
+    @(8800 mils, 5850 mils): Label 'GPIO25'
 [footprint_link_issues]: Footprint 'Fuse_2410_6125Metric' not found in library 'Fuse'
     ; warning
-    @(3950 mils, 6450 mils): Symbol F1 [Fuse]
+    @(13550 mils, 1400 mils): Symbol F1 [Fuse]
 
  ** ERC messages: 7  Errors 5  Warnings 2
 
