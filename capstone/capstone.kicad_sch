@@ -8753,7 +8753,7 @@
 		)
 		(uuid "fa6467d1-0f56-4741-9687-ebb6933d1b28")
 	)
-	(text_box "Power budget (peak current, 25% margin)\n+5V rail (U1 TPS56637, 6 A max):\n  Pi 4 + camera (J1)      1.50 A\n  DLP2000 EVM (J10)       1.07 A\n  Fan (J9)                  0.07 A\n  HC-SR04 (J11)           0.02 A\n  Total  2.66 A = 13.3 W   +25% = 3.3 A < 6 A\nVSYS rail (battery 8.25-12.6 V, F1 5 A):\n  U1 input, 94% eff.       13.3 W / 0.94 = 14.1 W\n  NIR LEDs (J6)           2 x 0.10 A = 0.21 A\n  Worst case at 8.25 V    14.1 / 8.25 + 0.21 = 1.92 A\n                           +25% = 2.4 A < 5 A\nUSB-C input (20 V x 2 A = 40 W):\n  Charger U2 (12.6 V x 1 A, 87% eff.) + U3 = 14.6 W\n                          +25% = 18.3 W < 40 W\nRuntime: 23.76 Wh / 12.1 W = 2.0 h (1.5 h with margin)"
+	(text_box "Power budget (peak current, 25% margin)\n+5V rail (U4 TPS56637, 6 A max):\n  Pi 4 + camera (J6)      1.50 A\n  DLP2000 EVM (J10)       1.07 A\n  Fan (J9)                  0.07 A\n  HC-SR04 (J4)           0.02 A\n  Total  2.66 A = 13.3 W   +25% = 3.3 A < 6 A\nVSYS rail (battery 8.25-12.6 V, F1 5 A):\n  U4 input, 94% eff.       13.3 W / 0.94 = 14.1 W\n  NIR LEDs (J11)           2 x 0.10 A = 0.21 A\n  Worst case at 8.25 V    14.1 / 8.25 + 0.21 = 1.92 A\n                           +25% = 2.4 A < 5 A\nUSB-C input (20 V x 2 A = 40 W):\n  Charger U3 (12.6 V x 1 A, 87% eff.) + U2 = 14.6 W\n                          +25% = 18.3 W < 40 W\nRuntime: 23.76 Wh / 12.1 W = 2.0 h (1.5 h with margin)"
 		(exclude_from_sim no)
 		(at 344.17 215.9 0)
 		(size 60.96 35.8877)
@@ -8837,7 +8837,7 @@
 		)
 		(uuid "c5acf41a-7e78-4244-ad8c-f1f800cea020")
 	)
-	(text_box "USB-C PD input only. U3 (AP33771C) requests 20 V\nover CC1/CC2. Needs a 20 V USB-C PD charger,\n45 W or more. A 5 V-only charger will not run the board."
+	(text_box "USB-C PD input only. U2 (AP33771C) requests 20 V\nover CC1/CC2. Needs a 20 V USB-C PD charger,\n45 W or more. A 5 V-only charger will not run the board."
 		(exclude_from_sim no)
 		(at 17.78 68.58 0)
 		(size 46.99 11.43)
