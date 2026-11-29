@@ -1,0 +1,63 @@
+Updated PWR_FLAG from #FLG04 to #FLG03.
+Updated PWR_FLAG from #FLG03 to #FLG04.
+Updated GND from #PWR03 to #PWR02.
+Updated GND from #PWR04 to #PWR03.
+Updated GND from #PWR02 to #PWR04.
+Updated GND from #PWR06 to #PWR05.
+Updated GND from #PWR07 to #PWR06.
+Updated GND from #PWR08 to #PWR07.
+Updated GND from #PWR09 to #PWR08.
+Updated GND from #PWR05 to #PWR09.
+Updated +5V from #PWR017 to #PWR015.
+Updated GND from #PWR019 to #PWR016.
+Updated GND from #PWR020 to #PWR017.
+Updated +3V3 from #PWR015 to #PWR018.
+Updated +5V from #PWR016 to #PWR019.
+Updated GND from #PWR018 to #PWR020.
+Updated GND from #PWR029 to #PWR028.
+Updated GND from #PWR030 to #PWR029.
+Updated GND from #PWR028 to #PWR030.
+Updated +5V from #PWR033 to #PWR032.
+Updated GND from #PWR034 to #PWR033.
+Updated +5V from #PWR035 to #PWR034.
+Updated GND from #PWR036 to #PWR035.
+Updated GND from #PWR037 to #PWR036.
+Updated +3V3 from #PWR032 to #PWR037.
+Updated 1uF from C4 to C2.
+Updated 10uF from C2 to C3.
+Updated 4.7uF from C5 to C4.
+Updated 1uF from C3 to C5.
+Updated 22uF from C14 to C7.
+Updated 0.68uF from C7 to C8.
+Updated 100 nF from C8 to C9.
+Updated 10 uF from C9 to C10.
+Updated 10 uF from C10 to C11.
+Updated 10 uF from C11 to C12.
+Updated 10 uF from C12 to C13.
+Updated 10 uF from C13 to C14.
+Updated SS34 from D4 to D3.
+Updated 1N4148WS from D3 to D4.
+Updated USB4125-GF-A from J2 to J1.
+Updated B2P-VH from J1 to J2.
+Updated B2B-PH-K-S(LF)(SN) from J8 to J5.
+Updated SSK04-FPH-254-B20 from J5 to J6.
+Updated SSQ-123-03-G-D from J6 to J7.
+Updated SSQ-123-03-G-D from J7 to J8.
+Updated B2B-PH-K-S from J10 to J9.
+Updated B2B-PH-K-S from J11 to J10.
+Updated B3B-PH-K-S from J9 to J11.
+Updated 6.2k from R4 to R3.
+Updated 5m from R5 to R4.
+Updated 200 from R6 to R5.
+Updated 39k from R7 to R6.
+Updated 52.3k from R8 to R7.
+Updated 10k from R3 to R8.
+Updated 100k from R27 to R24.
+Updated 100 from R26 to R25.
+Updated 4.7k from R24 to R26.
+Updated 4.7k from R25 to R27.
+Updated TVS2200DRV from U3 to U2.
+Updated LT3652HVEMSE#PBF from U2 to U3.
+Updated NSI45090JDT4G from U6 to U5.
+Updated NSI45090JDT4G from U5 to U6.
+Annotation complete.
