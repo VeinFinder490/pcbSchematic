@@ -8753,7 +8753,7 @@
 		)
 		(uuid "fa6467d1-0f56-4741-9687-ebb6933d1b28")
 	)
-	(text_box "Power budget (peak current, 25% margin)\n+5V rail (U4 TPS56637, 6 A max):\n  Pi 4 + camera (J6)      1.50 A\n  DLP2000 EVM (J10)       1.07 A\n  Fan (J9)                  0.07 A\n  HC-SR04 (J4)           0.02 A\n  Total  2.66 A = 13.3 W   +25% = 3.3 A < 6 A\nVSYS rail (battery 8.25-12.6 V, F1 5 A):\n  U4 input, 94% eff.       13.3 W / 0.94 = 14.1 W\n  NIR LEDs (J11)           2 x 0.10 A = 0.21 A\n  Worst case at 8.25 V    14.1 / 8.25 + 0.21 = 1.92 A\n                           +25% = 2.4 A < 5 A\nUSB-C input (20 V x 2 A = 40 W):\n  Charger U3 (12.6 V x 1 A, 87% eff.) + U2 = 14.6 W\n                          +25% = 18.3 W < 40 W\nRuntime: 23.76 Wh / 12.1 W = 2.0 h (1.5 h with margin)"
+	(text_box "Power budget (peak, 25% margin)\n+5V rail (U4 TPS56637)           Peak    +25%  Limit\n  Pi 4 + camera (J6)           1.50 A\n  DLP2000 EVM (J10)            1.07 A\n  Fan (J9)                     0.07 A\n  HC-SR04 (J4)                 0.02 A\n  Total                        2.66 A   3.3 A    6 A\nVSYS rail (battery 8.25-12.6 V)\n  U4 input (13.3 W / 0.94)     14.1 W\n  NIR LEDs (J11, 2 x 0.10 A)   0.21 A\n  Battery at 8.25 V (F1)       1.92 A   2.4 A    5 A\nUSB-C input (20 V x 2 A)\n  Charger U3 (87% eff.) + U2   14.6 W  18.3 W   40 W\nRuntime (23.76 Wh, 12.1 W)      2.0 h   1.5 h"
 		(exclude_from_sim no)
 		(at 344.17 215.9 0)
 		(size 60.96 35.8877)
@@ -8768,7 +8768,8 @@
 		)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(face "Consolas")
+				(size 1.397 1.397)
 			)
 			(justify left top)
 		)
